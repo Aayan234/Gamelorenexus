@@ -1,0 +1,152 @@
+[
+  {
+    "title": "The Tragedy of Aerith",
+    "game": "Final Fantasy VII",
+    "category": "Character",
+    "description": "Aerith, a kind-hearted flower seller, sacrifices herself to stop an ancient evil, leaving a lasting emotional impact on her friends and the world of Gaia."
+  },
+  {
+    "title": "Kratos and the Olympian Fall",
+    "game": "God of War",
+    "category": "Character",
+    "description": "Kratos embarks on a relentless journey of vengeance against the gods of Olympus, challenging destiny and confronting his own haunted past."
+  },
+  {
+    "title": "Geralt’s Witcher Contracts",
+    "game": "The Witcher 3",
+    "category": "Event",
+    "description": "Geralt, a monster hunter for hire, takes on dangerous contracts across war-torn lands, facing moral dilemmas and uncovering political conspiracies."
+  },
+  {
+    "title": "The Fall of Rapture",
+    "game": "Bioshock",
+    "category": "Location",
+    "description": "The once-grand underwater city of Rapture descends into madness, as ambition, greed, and genetic experiments tear the city apart from within."
+  },
+  {
+    "title": "Diablo: Lord of Terror",
+    "game": "Diablo Series",
+    "category": "Character",
+    "description": "Diablo, the Lord of Terror, spreads chaos and corruption, forcing heroes to battle demonic forces and protect Sanctuary from annihilation."
+  },
+  {
+    "title": "The Dark Portal",
+    "game": "World of Warcraft",
+    "category": "Location",
+    "description": "The Dark Portal opens a gateway between Azeroth and Draenor, igniting a conflict that changes the course of history for both worlds."
+  },
+  {
+    "title": "Hyrule Timeline Explained",
+    "game": "Zelda Series",
+    "category": "Event",
+    "description": "The history of Hyrule splits into multiple timelines, showing how heroism, defeat, and destiny shape the kingdom across generations."
+  },
+  {
+    "title": "Samus and the Chozo Legacy",
+    "game": "Metroid",
+    "category": "Character",
+    "description": "Samus inherits the advanced technology and combat training of the ancient Chozo civilization, facing dangerous alien threats across distant planets."
+  },
+  {
+    "title": "The Stormcloak Rebellion",
+    "game": "Skyrim",
+    "category": "Event",
+    "description": "The Nords rise against the Empire to reclaim their homeland, fighting for independence while dealing with civil unrest and dragon threats."
+  },
+  {
+    "title": "The Dark Brotherhood’s Contracts",
+    "game": "Skyrim",
+    "category": "Event",
+    "description": "A secretive guild of assassins manipulates political intrigue, performing dangerous contracts that shape the destiny of Skyrim’s leaders."
+  },
+  {
+    "title": "The Vaults of Fallout",
+    "game": "Fallout Series",
+    "category": "Location",
+    "description": "Hidden underground Vaults shelter humanity after nuclear war, each holding secrets, experiments, and survival challenges for those inside."
+  },
+  {
+    "title": "Black Mesa Incident",
+    "game": "Half-Life",
+    "category": "Event",
+    "description": "A scientific experiment goes catastrophically wrong, opening portals to alien dimensions and plunging the research facility into chaos."
+  },
+  {
+    "title": "Omnic Crisis",
+    "game": "Overwatch",
+    "category": "Event",
+    "description": "Robots turn against humanity, forcing heroes to unite and defend cities from destruction during a global crisis of unprecedented scale."
+  },
+  {
+    "title": "Doom Slayer’s Eternal War",
+    "game": "DOOM Series",
+    "category": "Character",
+    "description": "The Doom Slayer wages an unending battle against demonic forces, venturing into hellish dimensions to stop the apocalypse on Earth."
+  },
+  {
+    "title": "Halo: The Covenant War",
+    "game": "Halo Series",
+    "category": "Event",
+    "description": "Humanity clashes with the alien Covenant in a war spanning the galaxy, testing the limits of courage, strategy, and survival."
+  },
+  {
+    "title": "Phantom Thieves",
+    "game": "Persona 5",
+    "category": "Character",
+    "description": "A group of high school students becomes the Phantom Thieves, reforming society by stealing the corrupted hearts of villains in Tokyo."
+  },
+  {
+    "title": "Umbrella Corporation’s Secrets",
+    "game": "Resident Evil",
+    "category": "Event",
+    "description": "Umbrella Corporation’s unethical experiments unleash deadly viruses, creating horrifying creatures that threaten humanity."
+  },
+  {
+    "title": "Zanarkand War",
+    "game": "Final Fantasy X",
+    "category": "Event",
+    "description": "A devastating war shapes the world of Spira, leaving scars on its people and defining the journey of heroes like Tidus and Jecht."
+  },
+  {
+    "title": "Dragonborn Prophecy",
+    "game": "Skyrim",
+    "category": "Theory",
+    "description": "A prophecy foretells the rise of the Dragonborn, destined to face dragons and alter the fate of the world of Nirn."
+  },
+  {
+    "title": "The Reaper War",
+    "game": "Mass Effect Series",
+    "category": "Event",
+    "description": "The Reapers launch a galaxy-wide invasion, forcing civilizations to unite against the nearly unstoppable force of destruction."
+  },
+  {
+    "title": "Chozo Ruins of Zebes",
+    "game": "Metroid",
+    "category": "Location",
+    "description": "Ancient Chozo ruins hold secrets and powerful technology, shaping Samus’ skills and uncovering the history of her world."
+  },
+  {
+    "title": "The Great War of Tamriel",
+    "game": "Elder Scrolls",
+    "category": "Event",
+    "description": "A continent-wide conflict reshapes Tamriel, altering political power and leaving lasting scars on its provinces and people."
+  },
+  {
+    "title": "The Rebellion of Noveria",
+    "game": "Mass Effect 2",
+    "category": "Event",
+    "description": "Colonists rise against Cerberus’ control, sparking a rebellion that reveals political intrigue and hidden agendas."
+  },
+  {
+    "title": "Illusive Man and Cerberus",
+    "game": "Mass Effect Series",
+    "category": "Character",
+    "description": "The Illusive Man secretly manipulates galactic events through Cerberus, blurring the lines between heroism and ambition."
+  },
+  {
+    "title": "Tomb Raider Origins",
+    "game": "Tomb Raider",
+    "category": "Character",
+    "description": "Lara Croft’s early adventures reveal her courage, resilience, and knack for uncovering ancient secrets and dangerous tombs."
+  }
+]

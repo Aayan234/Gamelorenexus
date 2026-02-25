@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gamelore Nexus</title>
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Gamelore Nexus</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#loreSection">Lore</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Discover the Stories Behind Your Favorite Games</h2>
+    <p>Explore characters, events, locations, and theories from all your favorite games.</p>
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search lores..." onkeyup="searchLore()">
+    </div>
+</section>
+
+<section class="section" id="loreSection">
+    <h3>All Gaming Lores</h3>
+    <div class="grid" id="contentGrid"></div>
+</section>
+
+<footer>
+    © 2026 Gamelore Nexus. Curating the world of game stories.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
